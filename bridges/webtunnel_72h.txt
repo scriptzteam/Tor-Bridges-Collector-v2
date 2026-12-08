@@ -1,1 +1,2 @@
-webtunnel [2001:db8:1957:d273:5912:5ff1:1736:59f]:443 2C1196812A276216C0F3C8322F93FD426A712480 url=https://tor.ragster.xyz/webtunnel/4wzt7AxgQuSOBg_C_uvCJChqNN51BVbb6tZI91PYEjQ ver=0.0.7
+webtunnel [2001:db8:1171:a490:ea16:fbba:e327:8c48]:443 1508F567C54ECF5373CE2EF3BF02C62EEA1B320E url=https://tor.jmrp.eu/7Zkw18j2NWGK9X7PiiPUQRJB ver=0.0.7
+webtunnel [2001:db8:8986:42b5:a784:ef30:f5cd:5e26]:443 07C77888D2367C25CA875E2174D9B225140940E9 url=https://nextcloud.privacy-vbox.de/iJmug5bRcsKeVv45h7a0fvkL ver=0.0.3
