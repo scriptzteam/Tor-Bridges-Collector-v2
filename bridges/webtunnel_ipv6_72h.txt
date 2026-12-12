@@ -1,2 +1,2 @@
-webtunnel [2001:db8:aa7:c7dd:c93d:d808:5d1c:61a8]:443 EB3912C8ED083A9437557447739C894A1437B605 url=https://web01.axstet.de/OhqqE0TgZaMsJVdkpBv9OVwe ver=0.0.7
-webtunnel [2001:db8:ad13:e588:6629:afd2:cc58:6af5]:443 B51FD3150E208A600D00BCA5963B0EF5C867574F url=https://rot.ronaak.eu:443/iUFRXvAp3E3MHDiJ8453BaaM ver=0.0.2
+webtunnel [2001:db8:3df:df76:f4f2:adf2:f63a:c57c]:443 F5C8F7763FE25A5A6664971F0B4768E5D6A15024 url=https://tier1cdn.net/vbHp31yOV7ytucLapxfK3uzb ver=0.0.7
+webtunnel [2001:db8:4645:92e8:da76:d82f:3746:2320]:443 3FBF86ADCC8D39D30B3BE340FB0D87F64E64E7EE url=https://syndick.goon.li/thismustallbefakenews ver=0.0.5
