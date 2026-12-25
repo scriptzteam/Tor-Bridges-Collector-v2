@@ -2,7 +2,7 @@ name: Update Tor Bridges
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:  # Allow manual trigger
 
 permissions:
