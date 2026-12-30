@@ -1,2 +1,2 @@
-webtunnel [2001:db8:4b0:feea:81d8:72b9:95c1:cd62]:443 A6A5AF5E8410EB76647925F66AB2B5810A2C3791 url=https://wolkewolkewolke.zip/xrCyxOQH6HOe952fVtzKMGDN ver=0.0.7
 webtunnel [2001:db8:90fe:ab66:632e:6253:a16d:c15b]:443 48E7FE5AD683DC5C768A5E755D0B0B79DC8EBCC2 url=https://girafe.tel/418itlP1y6FTIGNe5iMyS41A ver=0.0.5
+webtunnel [2001:db8:c46f:e9dc:84cc:6c2d:8ad5:4dde]:443 714179D1BC5F20C2FFF726FB0DEB20993B47B792 url=https://web02.axstet.de/9KFmCj0rCNIguZMugpMAWPsf ver=0.0.7
