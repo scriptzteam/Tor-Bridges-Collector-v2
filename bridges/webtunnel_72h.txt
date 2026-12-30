@@ -1,2 +1,2 @@
-webtunnel [2001:db8:14c2:fde6:d1a:a0b:1594:b5d4]:443 9B39F8EFD845D1A89E223F08B887F94F63B7C486 url=https://bridge.64-83-2-102.sslip.io:8443/p/2f8c1d ver=0.0.7
-webtunnel [2001:db8:63b4:6bd7:a357:7858:898e:718c]:443 059AEB126918A33B8246E8136D565FF57753D5CF url=https://alwaysnewbie.eu.org/homesweethome ver=0.0.7
+webtunnel [2001:db8:90fe:ab66:632e:6253:a16d:c15b]:443 48E7FE5AD683DC5C768A5E755D0B0B79DC8EBCC2 url=https://girafe.tel/418itlP1y6FTIGNe5iMyS41A ver=0.0.5
+webtunnel [2001:db8:e4ed:896c:b394:b600:875a:b4cd]:443 E2D2B2DEC967F4183969249FB26270F31C5C6D00 url=https://zugsa3.randomcdn.lol/KA0ETJSR8ZObcxJMCAwgblsW ver=0.0.7
